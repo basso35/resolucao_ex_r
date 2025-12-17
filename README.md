@@ -1,0 +1,1 @@
+# resolucao_ex_r
